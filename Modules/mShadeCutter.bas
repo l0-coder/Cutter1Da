@@ -6,8 +6,6 @@ Option Explicit
 ' Project    :       Cutter1Da
 ' Procedure  :       SearchBestFirst
 ' Description:       最佳优先算法
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-7-3-10:45:10
 '
 ' Parameters :
@@ -359,8 +357,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       SearchTimeFirst
 ' Description:       快速优化算法
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2005-1-24-14:13:32
 '
 ' Parameters :       arrRawPart()
@@ -507,8 +503,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       SearchOffcutFirst
 ' Description:       余料优化函数
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2005-1-11-22:13:48
 '
 ' Parameters :       arrRawPart()
@@ -669,8 +663,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       SearchRawLength
 ' Description:       定尺优化
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2005-1-30-16:52:36
 '
 ' Parameters :       arrRawPart()
@@ -804,8 +796,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       SearchSimulateHand
 ' Description:       模拟人工优化法
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-7-3-10:45:36
 '
 ' Parameters :
@@ -822,8 +812,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       GenerateBestFirstSolution
 ' Description:       生成模拟人工优化的方案
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-7-6-15:44:02
 '
 ' Parameters :

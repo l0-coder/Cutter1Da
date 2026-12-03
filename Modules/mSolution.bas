@@ -6,8 +6,6 @@ Option Explicit
 ' Project    :       Cutter1Da
 ' Procedure  :       AddOneSolution
 ' Description:       增加一个方案到数组
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-16-22:06:21
 '
 ' Parameters :       udtSolution

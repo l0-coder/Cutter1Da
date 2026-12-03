@@ -307,8 +307,6 @@ End Property
 ' Project    :       Cutter1Da
 ' Procedure  :       Layout
 ' Description:       优化函数外部接口
-' Created by :       Project Administrator
-' Machine    :       LXQING
 ' Date-Time  :       2002-9-3-13:59:51
 '
 ' Parameters :       blnQuickly
@@ -437,11 +435,9 @@ End Sub
 
 '<CSCM>
 '--------------------------------------------------------------------------------
-' Project    :       Optimum1Dc
+' Project    :       Cutter1Da
 ' Procedure  :       ReadData
 ' Description:       数据读取函数
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-16-23:00:31
 '
 ' Parameters :       strDataFile
@@ -537,11 +533,9 @@ End Function
 
 '<CSCM>
 '--------------------------------------------------------------------------------
-' Project    :       Optimum1Dc
+' Project    :       Cutter1Da
 ' Procedure  :       WriteResultToFile
 ' Description:       写入排料方案函数
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-16-23:01:51
 '
 ' Parameters :       strResult
@@ -755,8 +749,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       ConstructIdentifierLayout
 ' Description:       根据排料方案的信息构造标识排料方案, 返回方案的可用数量
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2005-1-22-16:58:43
 '
 ' Parameters :       arrRawPart()
@@ -862,8 +854,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       WriteResultToProperty
 ' Description:       写入结果到属性中
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2005-1-12-15:05:18
 '
 ' Parameters :       arrRawPart()
@@ -1070,8 +1060,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       ReviseParameter
 ' Description:       用对象属性修正系统参数
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2005-1-12-14:43:02
 '
 ' Parameters :       udtPara

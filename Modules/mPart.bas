@@ -6,8 +6,6 @@ Option Explicit
 ' Project    :       Cutter1Da
 ' Procedure  :       AddOnePart
 ' Description:       增加一段型材
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-16-22:00:06
 '
 ' Parameters :       nQuantity
@@ -168,8 +166,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       AddOneRawPart
 ' Description:       增加一段原料
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-16-23:23:10
 '
 ' Parameters :       strRawPartLine
@@ -331,8 +327,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       AddOneParameter
 ' Description:       增加一个参数
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-17-1:33:49
 '
 ' Parameters :       strParameter
@@ -482,8 +476,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       InitParameter
 ' Description:       优化参数初始化函数
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-17-1:53:50
 '
 ' Parameters :
@@ -539,8 +531,6 @@ End Sub
 ' Project    :       Cutter1Da
 ' Procedure  :       String2Array
 ' Description:       将字符串转换为数组的函数
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-16-23:36:11
 '
 ' Parameters :       strValue
@@ -601,8 +591,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       IsNumber
 ' Description:       判断指定的字符串是否为数字
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-16-23:41:41
 '
 ' Parameters :       strValue

@@ -6,8 +6,6 @@ Option Explicit
 ' Project    :       Cutter1Da
 ' Procedure  :       OpenInputFile
 ' Description:       打开输入文件
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-16-23:17:05
 '
 ' Parameters :       strFile
@@ -36,8 +34,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       OpenOutputFile
 ' Description:       打开输出文件
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-16-23:17:32
 '
 ' Parameters :       strFile
@@ -66,8 +62,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       OpenAppendFile
 ' Description:       以追加模式打开文件
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-17-0:47:29
 '
 ' Parameters :       strFile
@@ -96,8 +90,6 @@ End Function
 ' Project    :       Cutter1Da
 ' Procedure  :       CloseTextFile
 ' Description:       关闭指定的文件
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-17-0:17:53
 '
 ' Parameters :       iFile
@@ -119,8 +111,6 @@ End Sub
 ' Project    :       Cutter1Da
 ' Procedure  :       VerValidate
 ' Description:       数据文本版本验证函数
-' Created by :       l.x.q
-' Machine    :       LXQING
 ' Date-Time  :       2004-6-16-23:28:36
 '
 ' Parameters :       sngVersion
